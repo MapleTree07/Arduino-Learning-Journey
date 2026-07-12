@@ -11,6 +11,7 @@ bool ledState = LOW;
 void setup(){
   pinMode(greenLed,OUTPUT);
   pinMode(button1,INPUT_PULLUP);
+  pinMode(button2,INPUT_PULLUP);
 }
 
 void loop(){
